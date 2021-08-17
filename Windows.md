@@ -1,4 +1,4 @@
-# Windows
+# Windows 10 (x64)
 So you've chosen to run on Windows? Excellent choice. Let's get you setup 😃
 
 ## 1. The Editor
@@ -33,20 +33,20 @@ The simulator depends on another repository, Cadmium, so you'll have to clone th
       <br>&emsp;&emsp;&emsp;↳ Cadmium
 <br> Here's the clone link: https://github.com/SimulationEverywhere/cadmium.git
 
-## 5. Test Run
+## 5. PowerShell 7
+The build script uses modern features not found in the version of PowerShell that comes with Windows (at least not in 2021) and the latest will need to be installed.
+1. Get the latest Windows .msi version for your system's architecture https://github.com/PowerShell/PowerShell/releases
+2. Install it
+3. Open it by typing 'PowerShell 7' in the Windows search
+4. Verify that `pwsh --version` shows the version is **at least** 7
+
+## 6. Test Run
 Before we move on to the dependencies, let's do a dry run and make sure everything is setup correctly so far.
-1. Open a PowerShell in the directory of SEVIRDS
+1. In the PowerShell navigate to the SEVIRDS directory
 2. `./run_simulation.ps1 -rebuild -verbose`
-You should see `Cadmium [Found]` followed by `python [NOTFOUND]`. This is good.
+<br>You should see `Cadmium [Found]` followed by `python [NOTFOUND]`. This is good.
 
-## 6. Installing Python
-With the last print in the terminal, there should be link to the python install [page](https://www.python.org/downloads/)
- 1. Download
- 2. Run the installer
- 3. On one of the pages there will be an option to 'add to PATH'. Make sure this is selected.
- 3. Restart the terminal and run the same command. It should say `python [FOUND]`
-
-## 7. Installing CMake
+## 7. CMake
 The next one to get is CMake and it's more or less the same process.
 1. Download the correct .msi from the [link](https://cmake.org/download/) in the terminal (Ctrl+Click)
 2. Run it
@@ -54,5 +54,55 @@ The next one to get is CMake and it's more or less the same process.
 4. Continue through with the installation process
 4. Restart the terminal and try the command again (You may have to restart your system for the PATH variable to become system wide)
 
-## 8. Installing Conda
+## 8. Python
+With the last print in the terminal, there should be link to the python install [page](https://www.python.org/downloads/)
+ 1. Download
+ 2. Run the installer
+ 3. On one of the pages there will be an option to 'add to PATH'. Make sure this is selected.
+ 3. Restart the terminal and run the same command. It should say `python [FOUND]`
 
+## 9. Conda
+Now onto Conda. This package manager helps aggregate all the python libraries we need in one place.
+1. Install Anaconda using the [link](https://www.anaconda.com/products/individual#windows) in the terminal
+2. Once installed search for (using the Windows search) 'Anaconda Powershell'
+3. `conda init`
+4. Close the Anaconda shell and the other shell
+5. Now open another powershell 7
+6. The command line should have a `(base)` at the beggining of it, like `(base) PS C:\Users\`
+7. ```
+   conda create --name geo_env
+   conda activate geo_env
+   conda install geopandas numpy matplotlib
+   ```
+
+## 10. Gcc
+We're almost done, but we still need the C++ compiler before being able to build and run a simulator.
+1. Get the installer at the [link](https://www.msys2.org/)
+2. Run the install and make sure the archicteture is set to x86_64, threads = posix, and exception = seh
+3. Complete the installation
+4. In the Windows Search type `edit the system environment variables` and open the first thing that popups
+5. In the window that pops up, click the 'Environment Variables'
+6. In the new window, scroll in the Systems Variables pane until you find 'Path'
+7. Click it and click the button 'Edit'
+8. Click 'New' and paste `C:\Program Files\mingw-w64\x86_64-8.1.0-posix-seh-rt_v6-rev0\mingw64\bin` in the textbox
+9. Click Ok, Ok, and Ok to close all three windows
+10. Now relaunch the powershell, navigate to SEVIRDS, and rerun the same command
+
+## 11. geo_env
+Now we've already installed this we just need to activate it.
+<br>&emsp;`conda activate geo_env`
+And you'll have to do this everytime in the future before running in fresh powershell. As long as the command line starts with (geo_env) you're good. Now all the dependencies should return as [FOUND].
+
+## 12. Boost
+This is the very last thing. It's a C++ librabry that's mainly used by Cadmium and so we need to install it
+1. Head over to the [boost page](https://www.boost.org/) and find the latest version under 'Current Release'
+2. Download the .zip (or the .7z if you have 7Zip on your system)
+3. Extract it and in a pwsh7 enter the directory
+4. `./boostrap.bat`. If it fails go to 12.1 if it succeeds go to 12.2
+### 12.1. Failed
+There's actually a small bug (at the time of writing) in the bat file that doesn't allow you to pick a different toolset other then msvc and since we didn't install Visual Studios it throws an error.
+1. Open the file in a text editor
+2. Closer to the top of the file there's the line `call .\build.bat`. Add `mingw` to the end of the line
+3. Save and close, then rerun the bootstrap in the terminal. 🤞 it works
+### 12.2 Succeeds
+1. `b2 install` (This will take a while to complete)
