@@ -1,5 +1,5 @@
 ## Windows 10/11 (x64)
-1. https://code.visualstudio.com/Download
+1. https://code.visualstudio.com/Download and install
 2. Run the program and from the top open the SEVIRDS folder (File>Open Folder)
 3. From the bar on the left, select Extensions (the icon should look like 4 blocks
 4. Search for and install these extensions (some of these may already be installed):
@@ -13,7 +13,7 @@
 7. You should see the Geography-Based-SEIRDS-Vaccinated directory. Add a folder with the name `.vscode`
 8. Create `c_cpp_properties.json` in this folder
 9. Paste this
-```
+```json
 {
     "configurations": [
         {
@@ -40,7 +40,7 @@
 ### [Optional] Debugging
 1. In the .vscode directory create `launch.json`
 2. Paste
-```
+```json
 {
     "version": "0.2.0",
     "configurations": [
@@ -71,8 +71,43 @@
     5. Lastly, if you right-click a breakpoint and select 'Edit Expression' you can specify when the breakpoint is activated. Try setting the one you already have  to `argc > 3`, run the program and see how it doesn't stop. Now set it to `argc > 2` and it'll stop.
 
 Welcome to debugging 😀
-### [Optional] Configuring CMake Extension
-### [Optional] Integrating Conda into Visual Studios 
+
+### [Optional] Integrating Conda into the Terminal
+To save some time, we can setup the itegrated terminal in VSCode to auto start with geo_env
+1. Click the gear icon at the bottom left
+2. Select Settings
+3. At the top right select the icon of a file with an arrow (if you hover over it, the tooltip should say 'Open Settings (JSON)')
+4. In the json add
+```json
+    "terminal.integrated.profiles.windows": {
+            "Conda (geo_env)": {
+            "overrideName": true,
+            "path": "pwsh.exe",
+            "args": "-NoExit -Command \"conda activate geo_env\"",
+            "cwd": "C:/Users/erme2/Documents/Github/Geography-Based-SEIRDS-Vaccinated",
+            },
+        },
+    },
+```
+5. Open the terminal (Ctrl+`)
+6. Next to the '+' expand the dropdown and select 'Conda (geo_env)'
+7. Try running a simulation
+
 ## Ubuntu
-1. https://code.visualstudio.com/Download
+1. https://code.visualstudio.com/Download and install
 2. Run the program and from the top open the SEVIRDS folder (File>Open Folder)
+
+Coming Soon...
+
+## OS Irrelevant Tips and Tricks
+### Configuring CMake Extension
+The CMake extension is nice for the suggestions it provides while editing the CMakeLists.txt and can even build the simulator 😮, but it can get a little pesky when it builds everytime you save the CMakeLists file. Here's how to clean all that up:
+1. Click the gear icon at the bottom left
+2. Select Settings
+3. At the top right select the icon of a file with an arrow (if you hover over it, the tooltip should say 'Open Settings (JSON)')
+4. In the json add 
+   ```json
+    "cmake.configureOnOpen": false,
+    "cmake.configureOnEdit": false,
+   ```
+Additionally you can hide the CMake options on the bottom bar of the editor by right clicking the bar and selecting the CMake option
