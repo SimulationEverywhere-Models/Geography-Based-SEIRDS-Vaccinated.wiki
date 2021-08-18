@@ -37,6 +37,40 @@
 11. Wait for a moment and see if VSCode shows any errors:
     * _cannot open source file "cadmium..."_ -> You haven't set your Cadmium path correctly in the .json. 
     * _cannot open source file "boost..."_ -> Double check the path in the .json matches your path (take a look at the version number especially)
+### [Optional] Debugging
+1. In the .vscode directory create `launch.json`
+2. Paste
+```
+{
+    "version": "0.2.0",
+    "configurations": [
+         {
+            "name": "SEVIRDS (Ontario)",
+            "type": "cppdbg",
+            "request": "launch",
+            "program": "${workspaceRoot}/bin/pandemic-geographical_model.exe",
+            "args": [ "${workspaceFolder}/config/scenario_ontario.json" ],
+            "console": "integratedTerminal",
+            "MIMode": "gdb",
+            "miDebuggerPath": "C:\\Program Files\\mingw-w64\\x86_64-8.1.0-posix-seh-rt_v6-rev0\\mingw64\\bin\\gdb.exe",
+            "cwd": "${workspaceRoot}"
+        }
+    ]
+}
+```
+* Before running make sure you have scenario_ontario.json in the config directory. If not `.\run_simulation.ps1 -GenScenario on`. 
+* You'll also have to build as debug `./run_simulation -rebuild -verbose -DebugSim`. 
+3. Open the debug pane from the left side (looks like a little bug next to a play button)
+4. Make sure the correct configuration is selected in the dropdown
+5. Open main.cpp again. Go to the line with `if (argc < 2)` (should be near the top of the main function) and place a breakpoint (click with your mouse to the blank space before the line number). You should see a red dot appear there
+6. Finally, in the debug pane again, press the green button (or F5 on your keyboard). The program should stop on that line (it'll be highlighed in yellow. If you haven't debugged before, it's a little bit much to explain it here but to put it briefly you can pause the program while it's running and peak all the variables being used in the scope where the program is paused.
+    1. In the debug pane you'll see the 'Locals' which contain variables set in that scope.
+    2. 'Watch' allows you to put it in your own variables or statements to watch. Using the '+' add `argv[1]` as an example of a variable and `argc < 2` as an example of a statement 
+    3. The 'Call Stack' allows you to follow the stack from where your current breakpoint (or even error) is located. If you expand Thread #1 you'll see main(). Pausing the program further along in the code like in geographical_cell.hpp will show a longer stack
+    4. 'Breakpoints' shows you all the breakpoints you've set. You can turn off ones you don't need right now or even delete them
+    5. Lastly, if you right-click a breakpoint and select 'Edit Expression' you can specify when the breakpoint is activated. Try setting the one you already have  to `argc > 3`, run the program and see how it doesn't stop. Now set it to `argc > 2` and it'll stop.
+
+Welcome to debugging 😀
 ### [Optional] Configuring CMake Extension
 ### [Optional] Integrating Conda into Visual Studios 
 ## Ubuntu
