@@ -9,3 +9,8 @@ You'll learn everything there is to know about getting setup with SEVIRDS reposi
 2. If you figure out how to get it working right on another one. Create a page detailing how and add it's link here
 ## Quality of Life Improvements
 Coming Soon...
+## Understanding the Simulation Script
+1. On Windows (Coming Soon...)
+2. On Linux (Coming Soon...)
+## Getting to Know the Repo
+Coming Soon...
