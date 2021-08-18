@@ -95,7 +95,7 @@ This is the very last thing. It's a C++ librabry that's mainly used by Cadmium a
 1. Head over to the [boost page](https://www.boost.org/) and find the latest version under 'Current Release'
 2. Download the .zip (or the .7z if you have 7Zip on your system)
 3. Extract it and in a pwsh7 enter the directory
-4. `./boostrap.bat`. If it fails go to 12.1 if it succeeds go to 12.2
+4. `./bootstrap.bat`. If it fails go to 12.1 if it succeeds go to 12.2
 ### 11.1. Failed
 There's actually a small bug (at the time of writing) in the bat file that doesn't allow you to pick a different toolset other then msvc and since we didn't install Visual Studios it throws an error.
 1. Open the file in a text editor
