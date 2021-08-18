@@ -106,3 +106,21 @@ There's actually a small bug (at the time of writing) in the bat file that doesn
 3. Save and close, then rerun the bootstrap in the terminal. 🤞 it works
 ### 12.2 Succeeds
 1. `b2 install` (This will take a while to complete)
+2. Once it's done check your C drive (right at the root) and you should see a Boost directory. Move it into ProgramFiles
+3. Now we need to add it to the PATH. In the Windows search type 'environment variables' and select the first option
+4. Navigate to the _path_ varibale under **System Variables** and add `C:\Program Files\Boost` as a new entity in the list
+That should be it!
+
+## 13. Colors
+By default PowerShell doesn't have terminal colors enabled and a good amount of colors are used to make it clearer to spot important information. Luckily it's pretty easy to turn on. Paste the following command in the shell:
+<br>```Set-ItemProperty HKCU:\Console VirtualTerminalLevel -Type DWORD 1```
+<br>Now restart the shell. Navigate back to SEVIRDS. `conda activate geo_env`. `.\run_simulation.ps1 -GenScenario on`
+<br>You should see the progress in color and not like `←[033m`
+
+## 14. Running a simulation
+Now that everything is setup it's time to run a simulation.
+<br>```.\run_simulation.ps1 on```
+<br>When it's done and it succeeded, the location of the results will be displayed in the terminal.
+
+## 15. Setting up the GIS Viewer [Temporary]
+Currently the GIS Viewer requires Java to be setup, however work on a new parser is being done now and so this section is marked as temporary and why it is not included as a dependency.
