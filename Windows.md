@@ -95,14 +95,14 @@ This is the very last thing. It's a C++ librabry that's mainly used by Cadmium a
 1. Head over to the [boost page](https://www.boost.org/) and find the latest version under 'Current Release'
 2. Download the .zip (or the .7z if you have 7Zip on your system)
 3. Extract it and in a pwsh7 enter the directory
-4. `./bootstrap.bat mingw`. If it fails go to 12.1 if it succeeds go to 12.2
+4. `.\bootstrap.bat mingw`. If it fails go to 12.1 if it succeeds go to 12.2
 ### 11.1. Failed
 There's actually a small bug (at the time of writing) in the bat file that doesn't allow you to pick a different toolset other then msvc and since we didn't install Visual Studios it throws an error.
 1. Open the file in a text editor
 2. Closer to the top of the file there's the line `call .\build.bat`. Add `mingw` to the end of the line
 3. Save and close, then rerun the bootstrap in the terminal. 🤞 it works
 ### 11.2 Succeeds
-1. `b2 install --prefix=C:/Boost/ toolset=mingw` (This will take a while to complete)
+1. `.\b2.exe install --prefix=C:/Boost/ toolset=gcc` (This will take a while to complete)
 2. Once it's done check your C drive (right at the root) and you should see a Boost directory. Move it into ProgramFiles
 3. Now we need to add it to the PATH. In the Windows search type 'environment variables' and select the first option
 4. Navigate to the _path_ varibale under **System Variables** and add `C:\Program Files\Boost` as a new entity in the list
