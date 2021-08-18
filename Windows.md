@@ -133,4 +133,4 @@ Currently the GIS Viewer requires Java to be setup, however work on a new parser
 
 ## For Developers
 Now that you have the simulator running, it's time to get to coding. I ([Eric Mereu](https://github.com/Fosmos)) used Visual Studio Code so I know how to get you setup in that editor. If you prefer another go for it, but be sure to come back here and add the steps to getting it to work.
-* VSCode
+* [VSCode](https://github.com/SimulationEverywhere-Models/Geography-Based-SEIRDS-Vaccinated/wiki/VSCode#windows-1011-x64)
