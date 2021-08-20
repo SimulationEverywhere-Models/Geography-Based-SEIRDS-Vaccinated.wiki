@@ -1,10 +1,11 @@
-# Windows 10/11 (x64)
-So you've chosen to run on Windows? Excellent choice. Let's get you setup 😃
+_If you just want to run the simulator and not develop it, stop at <>_.
 
 ## 1. Git
-Once you have your editor fired up, you need get setup with Git. With this you'll be able to get the repository and upload your changes so they're safe and sound in the cloud. Get the latest version of [Git](https://git-scm.com/downloads). Verify you have it working by opening a PowerShell and typing `git --version`.
-### 2.1 [Optional] GitHub Desktop
-GitHub offers program that greatly simplifies interfacing with the service. Highly recommended -> [GitHub Desktop Client](https://desktop.github.com/)
+With this you'll be able to get the repository onto your system. 
+1. Get the latest version of [Git](https://git-scm.com/downloads)
+2. Verify you have it working by opening a PowerShell and typing `git --version`.
+### 2.1 [Optional - Useful For Developing] GitHub Desktop
+GitHub offers a program that greatly simplifies interfacing with the service. Highly recommended -> [GitHub Desktop Client](https://desktop.github.com/)
 
 ## 2. Cloning the Repository
 Now it's time to get the SEVIRDS repository onto your system.
