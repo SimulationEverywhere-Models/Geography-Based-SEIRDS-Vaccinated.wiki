@@ -1,4 +1,3 @@
-## Windows 10/11 (x64)
 1. https://code.visualstudio.com/Download and install
 2. Run the program and from the top open the SEVIRDS folder (File>Open Folder)
 3. From the bar on the left, select Extensions (the icon should look like 4 blocks
@@ -12,6 +11,9 @@
 6. On the left bar select the Explorer (icon looks like two files stacked)
 7. You should see the Geography-Based-SEIRDS-Vaccinated directory. Add a folder with the name `.vscode`
 8. Create `c_cpp_properties.json` in this folder
+
+_Continue on [Windows](https://github.com/SimulationEverywhere-Models/Geography-Based-SEIRDS-Vaccinated/wiki/VSCode#windows-1011-x64)/[Linux](https://github.com/SimulationEverywhere-Models/Geography-Based-SEIRDS-Vaccinated/wiki/VSCode#ubuntu)_
+## Windows 10/11 (x64)
 9. Paste this
 ```json
 {
@@ -32,11 +34,7 @@
     "version": 4
 }
 ```
-10. Replace the \<Path to Cadmium\> with your path to that repository
-10. In the Explorer again, open src>main.cpp
-11. Wait for a moment and see if VSCode shows any errors:
-    * _cannot open source file "cadmium..."_ -> You haven't set your Cadmium path correctly in the .json. 
-    * _cannot open source file "boost..."_ -> Double check the path in the .json matches your path (take a look at the version number especially)
+_[Continue](#setup-steps-(continued))_
 ### [Optional] Debugging
 1. In the .vscode directory create `launch.json`
 2. Paste
@@ -94,11 +92,28 @@ To save some time, we can setup the itegrated terminal in VSCode to auto start w
 7. Try running a simulation
 
 ## Ubuntu
-1. https://code.visualstudio.com/Download and install
-2. Run the program and from the top open the SEVIRDS folder (File>Open Folder)
-
-Coming Soon...
-
+9. Paste this
+```json
+{
+    "configurations": [
+        {
+            "name": "GCC",
+            "includePath": [ "<Path to Cadmium>/cadmium//**" ],
+            "compilerPath": "/usr/bin/gcc",
+            "cStandard": "gnu17",
+            "cppStandard": "gnu++14",
+            "intelliSenseMode": "gcc-x64"
+        }
+    ],
+    "version": 4
+}
+```
+## Setup Steps (Continued)
+10. Replace the \<Path to Cadmium\> with your path to that repository
+11. In the Explorer again, open src>main.cpp
+12. Wait for a moment and see if VSCode shows any errors:
+    * _cannot open source file "cadmium..."_ -> You haven't set your Cadmium path correctly in the .json.
+    * _cannot open source file "boost..._"-> Double check the path in the .json matches your path (take a look at the version number especially)
 ## OS Irrelevant Tips and Tricks
 ### Configuring CMake Extension
 The CMake extension is nice for the suggestions it provides while editing the CMakeLists.txt and can even build the simulator 😮, but it can get a little pesky when it builds everytime you save the CMakeLists file. Here's how to clean all that up:
