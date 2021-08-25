@@ -56,5 +56,17 @@ sudo apt install libboost-all-dev
   ./run_simulation.sh -a=ontario
   ```
 _You may get an error saying "could not find command run_simulation.sh". In that case run `chmod +x run_simulation.sh`, then try again._
+## [Optional] Valgrind Memory Leak Checker and Performance Profiler
+Valgrind is useful for checking if memory is being leaked during execution and you can also run it to profile the model's performance and get useful feedback such as which function or even line in code is taking most of the system resources.
+### Memory Leak Checker
+1. `sudo apt install valgrind`
+2. Navigate to the SEVIRDS repo in the terminal
+3. `./run_simulation.sh -val -a=ontario`
+This will take much longer to run
+### Profiling
+1. `sudo apt install valgrind kcachegrind`
+2. Navigate to the SEVIRDS repo in the terminal
+3. ./run_simulation.sh -p -a=ontario
+4. Once it's done you can either look at the raw file in bin/ (it'll be called callgrind.out.####) or you can open the KCachegrind application and open that same file to get more comprehensive view of the results
 ## [Optional] [VSCode](https://github.com/SimulationEverywhere-Models/Geography-Based-SEIRDS-Vaccinated/wiki/VSCode)
 
