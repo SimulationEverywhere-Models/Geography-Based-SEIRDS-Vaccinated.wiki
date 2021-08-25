@@ -1,3 +1,4 @@
+Now that you have the simulator running, it's time to get to coding. Visual Studio Code is an excellent light to medium weight editor and this page will help you get setup using it on Linux or Windows.
 1. https://code.visualstudio.com/Download and install
 2. Run the program and from the top open the SEVIRDS folder (File>Open Folder)
 3. From the bar on the left, select Extensions (the icon should look like 4 blocks
