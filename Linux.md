@@ -56,5 +56,5 @@ sudo apt install libboost-all-dev
   ./run_simulation.sh -a=ontario
   ```
 _You may get an error saying "could not find command run_simulation.sh". In that case run `chmod +x run_simulation.sh`, then try again._
-## [Optional] [VSCode](https://github.com/SimulationEverywhere-Models/Geography-Based-SEIRDS-Vaccinated/wiki/VSCode#ubuntu)
+## [Optional] [VSCode](https://github.com/SimulationEverywhere-Models/Geography-Based-SEIRDS-Vaccinated/wiki/VSCode)
 
