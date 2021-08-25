@@ -2,7 +2,7 @@
 You'll learn everything there is to know about getting setup with SEVIRDS repository whether you run Linux or Windows.
 
 ## Begin Your Journey.. Choose Your OS
-1. [Windows](https://github.com/SimulationEverywhere-Models/Geography-Based-SEIRDS-Vaccinated/wiki/Windows)
+1. [Windows](https://github.com/SimulationEverywhere-Models/Geography-Based-SEIRDS-Vaccinated/wiki/Windows-10-11-(x64))
 2. [Linux](https://github.com/SimulationEverywhere-Models/Geography-Based-SEIRDS-Vaccinated/wiki/Linux-(Debian))
 ## Choose your Editor
 1. If you plan on using VSCode you can find some help [here](https://github.com/SimulationEverywhere-Models/Geography-Based-SEIRDS-Vaccinated/wiki/VSCode)
