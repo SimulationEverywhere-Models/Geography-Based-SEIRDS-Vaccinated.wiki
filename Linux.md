@@ -28,7 +28,33 @@ sudo apt install libboost-dev
 sudo apt install libboost-all-dev
 ```
 ### Conda
+1. Select 64-Bit (x86) Installer (Linux) from https://www.anaconda.com/products/individual
+2. Run the .sh form a terminal
+3. Once finished, reopen the terminal and run:
+   ```
+   conda create --name geo_env
+   conda activate geo_env
+   conda install geopandas numpy matplotlib
+   ```
 ## Setup SEVIRDS on Linux
 ### Cadmium
+1. In the file explorer, select a location to download Cadmium, right click and open in a terminal
+2. 
+   ```
+   git clone https://github.com/SimulationEverywhere/cadmium.git
+   cd cadmium
+   git submodule update --init --recursive
+   ```
 ### SEVIRDS
-## [Optional] VSCode
+1. In the same directory where Cadmium is stored (but not in the Cadmium directory itself!)
+2. `git clone https://github.com/SimulationEverywhere-Models/Geography-Based-SEIRDS-Vaccinated.git`
+## Running a Simulation
+1. Open a terminal in the SEVIRDS repository
+2.
+  ```
+  conda activate geo_env
+  ./run_simulation.sh -a=ontario
+  ```
+_You may get an error saying "could not find command run_simulation.sh". In that case run `chmod +x run_simulation.sh`, then try again._
+## [Optional] [VSCode](https://github.com/SimulationEverywhere-Models/Geography-Based-SEIRDS-Vaccinated/wiki/VSCode#ubuntu)
+
