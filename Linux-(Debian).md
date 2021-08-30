@@ -23,7 +23,7 @@ sudo apt update
 sudo apt install gcc
 sudo apt install python3
 sudo apt install default-jre
-sudo apt install make
+sudo apt install cmake
 sudo apt install libboost-dev
 sudo apt install libboost-all-dev
 ```
