@@ -1,4 +1,4 @@
-# Welcome to the Geography-Based-SEIRDS-Vaccinated wiki!
+# Welcome to the Geography-Based-SEVIRDS wiki!
 You'll learn everything there is to know about getting setup with SEVIRDS repository whether you run Linux or Windows.
 
 ## Setup Your System (Compiling and Running)
