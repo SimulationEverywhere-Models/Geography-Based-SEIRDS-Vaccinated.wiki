@@ -7,8 +7,6 @@ You'll learn everything there is to know about getting setup with SEVIRDS reposi
 ## Choose your Editor
 1. If you plan on using VSCode you can find some help [here](https://github.com/SimulationEverywhere-Models/Geography-Based-SEIRDS-Vaccinated/wiki/VSCode)
 2. If you figure out how to get it working right on another one. Create a page detailing how and add it's link here
-## Quality of Life Improvements
-Coming Soon...
 ## Understanding the Simulation Script
 1. On Windows (Coming Soon...)
 2. On Linux (Coming Soon...)
