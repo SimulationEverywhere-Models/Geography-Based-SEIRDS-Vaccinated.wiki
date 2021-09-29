@@ -79,13 +79,15 @@ By default colors are turned off in PowerShell but can be turned on using a regi
 3. Restart the shell
 
 ## 11. Running a Simulation
-Now that everything is setup it's time to run a simulation. Navigate to the SEVIRDS repository in a PowerShell7. Then run `conda activate geo_env`.
-<br>`.\run_simulation.ps1 <config>`
+Now that everything is setup it's time to run a simulation
+1. Navigate to the SEVIRDS repository in a PowerShell7
+2. Then run `conda activate geo_env`
+3. Run `.\run_simulation.ps1 <config>`
 <br>Where `<config>` is the name of a valid config directory (see the ontario and ottawa configs for an example), under `/Scripts/Input_Generator/`, beginning with the name of the region, followed by an underscore, and then whatever else you want. As an example:
-1. Copy and paste the 'ontario' config, found under `/Scripts/Input_Generator/`, in the same directory
-2. Name it to `ontario_noVaccines`
-3. In `ontario_noVaccines/default.json`, scroll down till you find `"Vaccinations" : true` and change the `true` to `false`
-4. Save the file
-3. `.\run_simulation.ps1 ontario_noVaccines`
+4. Copy and paste the 'ontario' directory, found under `/Scripts/Input_Generator/`, in the same directory
+5. Rename it to `ontario_noVaccines`
+6. In `ontario_noVaccines/default.json`, scroll down till you find `"Vaccinations" : true` and change the `true` to `false`
+7. Save the file
+8. `.\run_simulation.ps1 ontario_noVaccines`
 
 When it's done and succeeded, you'll just have completed a simulation on the Ontario region with vaccines turned off and the location of the results will be displayed in the terminal. The benefit here is being able to have custom scenarios each in their own separate folder, keeping things tidier and a lot easier to navigate.
