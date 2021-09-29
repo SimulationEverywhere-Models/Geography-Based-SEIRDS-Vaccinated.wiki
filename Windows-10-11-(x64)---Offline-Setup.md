@@ -66,7 +66,7 @@ _All further instructions assume the above have been moved to the offline system
 5. The command line should have a `(base)` at the beginning such as `(base) PS C:\Users\`
 6. Run `conda create --name geo_env` and then `conda activate geo_env`
 
-## 9. Conda Modules
+## 9. Conda Packages
 1. Open a PowerShell7 and run `conda activate geo_env`
 2. Run `conda install <path to package>/geopandas-0.40-py37_1.tar.bz2
 3. Run `conda install <path to package>/numpy-1.20.3-py39ha4e8547_0.tar.bz2
