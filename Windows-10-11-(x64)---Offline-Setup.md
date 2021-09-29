@@ -68,9 +68,9 @@ _All further instructions assume the above have been moved to the offline system
 
 ## 9. Conda Packages
 1. Open a PowerShell7 and run `conda activate geo_env`
-2. Run `conda install <path to package>/geopandas-0.40-py37_1.tar.bz2
-3. Run `conda install <path to package>/numpy-1.20.3-py39ha4e8547_0.tar.bz2
-4. Run `conda install <path to pacakge>/matplotlib-3.4.2-py39haa95532_0.tar.bz2
+2. Run `conda install <path to package>/geopandas-0.40-py37_1.tar.bz2`
+3. Run `conda install <path to package>/numpy-1.20.3-py39ha4e8547_0.tar.bz2`
+4. Run `conda install <path to pacakge>/matplotlib-3.4.2-py39haa95532_0.tar.bz2`
 
 ## 10. Setting Colors
 By default colors are turned off in PowerShell but can be turned on using a registry key
