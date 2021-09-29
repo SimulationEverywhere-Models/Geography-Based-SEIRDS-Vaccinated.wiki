@@ -79,7 +79,7 @@ By default colors are turned off in PowerShell but can be turned on using a regi
 3. Restart the shell
 
 ## 11. Running a Simulation
-Now that everything is setup it's time to run a simulation. Navigate to the SEVIRDS repository in a PowerShell7.
+Now that everything is setup it's time to run a simulation. Navigate to the SEVIRDS repository in a PowerShell7. Then run `conda activate geo_env`.
 <br>`.\run_simulation.ps1 <config>`
 <br>Where `<config>` is the name of a valid config directory (see the ontario and ottawa configs for an example), under `/Scripts/Input_Generator/`, beginning with the name of the region, followed by an underscore, and then whatever else you want. As an example:
 1. Copy and paste the 'ontario' config, found under `/Scripts/Input_Generator/`, in the same directory
