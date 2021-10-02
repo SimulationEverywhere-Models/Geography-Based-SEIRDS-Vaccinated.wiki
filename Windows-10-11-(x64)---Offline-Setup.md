@@ -27,7 +27,7 @@ _All further instructions assume the above have been moved to the offline system
 
 ## 4. Install CMake
 1. Run the installer
-2. One of the windows in the installer will have two checkboxes with references to PATH. Select either of them.
+2. One of the windows in the installer will have a few radio buttons with references to PATH. Select either of them.
 3. Continue with the installation process until completed
 
 ## 5. Install GCC
