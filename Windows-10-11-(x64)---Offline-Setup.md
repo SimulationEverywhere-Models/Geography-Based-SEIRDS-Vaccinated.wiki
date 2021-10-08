@@ -38,7 +38,7 @@ _All further instructions assume the above have been moved to the offline system
 5. In the window that pops up, click 'Environment Variables'
 6. In the new window, scroll in the Systems Variables pane until you find 'Path'
 7. Select it and click 'Edit'
-8. Click 'New' and paste `C:\Program Files\mingw-w64\x86_64-8.1.0-posix-seh-rt_v6-rev0\mingw64\bin` in the textbox _(double check this path exists for you in the file explorer)_
+8. Click 'New' and paste `C:\Program Files\mingw-w64\x86_64-8.1.0-release-posix-seh-rt_v6-rev0\mingw64\bin` in the textbox _(double check this path exists for you in the file explorer)_
 9. Click Ok, Ok, and Ok to close all three windows
 
 ## 6. Boost
