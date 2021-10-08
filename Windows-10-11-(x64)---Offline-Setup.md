@@ -6,7 +6,7 @@ Download each of the following and move them to the offline computer (via USB, p
 - [Cadmium Repository](https://github.com/SimulationEverywhere/cadmium/archive/refs/heads/master.zip)
 - [PowerShell 7.1.4](https://github.com/PowerShell/PowerShell/releases/download/v7.1.4/PowerShell-7.1.4-win-x64.msi)
 - [CMake 3.21.3](https://github.com/Kitware/CMake/releases/download/v3.21.3/cmake-3.21.3-windows-x86_64.msi)
-- [GCC 7.2.0](http://sourceforge.net/projects/mingw-w64/files/Toolchains%20targetting%20Win32/Personal%20Builds/mingw-builds/installer/mingw-w64-install.exe/download)
+- [GCC 8.1.0](https://sourceforge.net/projects/mingw-w64/files/Toolchains%20targetting%20Win64/Personal%20Builds/mingw-builds/8.1.0/threads-posix/seh/x86_64-8.1.0-release-posix-seh-rt_v6-rev0.7z)
 - [Boost 1.77.0](https://boostorg.jfrog.io/ui/native/main/release/1.77.0/source/) (Get the .zip)
 - [Python 3.9.7](https://www.python.org/ftp/python/3.9.7/python-3.9.7-amd64.exe)
 - [Anaconda 3](https://repo.anaconda.com/archive/Anaconda3-2021.05-Windows-x86_64.exe)
