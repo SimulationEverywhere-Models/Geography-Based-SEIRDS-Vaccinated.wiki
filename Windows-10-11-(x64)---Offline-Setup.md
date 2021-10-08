@@ -11,6 +11,7 @@ Download each of the following and move them to the offline computer (via USB, p
 - [Python 3.9.7](https://www.python.org/ftp/python/3.9.7/python-3.9.7-amd64.exe)
 - [Anaconda 3](https://repo.anaconda.com/archive/Anaconda3-2021.05-Windows-x86_64.exe)
 - [GeoPandas](https://anaconda.org/anaconda/geopandas/0.4.0/download/win-64/geopandas-0.4.0-py37_1.tar.bz2)
+- [GeoPandas-Base](https://anaconda.org/conda-forge/geopandas-base/0.10.1/download/noarch/geopandas-base-0.10.1-pyha770c72_0.tar.bz2)
 - [Numpy](https://anaconda.org/anaconda/numpy/1.20.3/download/win-64/numpy-1.20.3-py39ha4e8547_0.tar.bz2)
 - [MatPlotLib](https://anaconda.org/anaconda/matplotlib/3.4.2/download/win-64/matplotlib-3.4.2-py39haa95532_0.tar.bz2)
 - _The GISViewer will not work on an offline system so no need to install Java_
