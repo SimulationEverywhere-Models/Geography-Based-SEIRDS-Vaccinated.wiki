@@ -31,9 +31,9 @@ _All further instructions assume the above have been moved to the offline system
 3. Continue with the installation process until completed
 
 ## 5. Install GCC
-1. Run the installer (should be called mingW-w64-install.exe)
-2. Make sure architecture is set to **x86_64**, **threads** = **posix**, and **exception** = **seh**
-3. Complete the installation
+1. Extract the folder using 7zip (either on the online or offline machine. As long as the uncompressed folder makes it to the offline machine)
+2. Create a folder `C:\Program Files\mingw-w64`
+3. Move the extracted folder into this directory
 4. Using the Windows Search open `environment variables`
 5. In the window that pops up, click 'Environment Variables'
 6. In the new window, scroll in the Systems Variables pane until you find 'Path'
