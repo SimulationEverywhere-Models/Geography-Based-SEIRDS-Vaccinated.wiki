@@ -10,10 +10,7 @@ Download each of the following and move them to the offline computer (via USB, p
 - [Boost 1.77.0](https://boostorg.jfrog.io/ui/native/main/release/1.77.0/source/) (Get the .zip)
 - [Python 3.9.7](https://www.python.org/ftp/python/3.9.7/python-3.9.7-amd64.exe)
 - [Anaconda 3](https://repo.anaconda.com/archive/Anaconda3-2021.05-Windows-x86_64.exe)
-- [GeoPandas](https://anaconda.org/anaconda/geopandas/0.4.0/download/win-64/geopandas-0.4.0-py37_1.tar.bz2)
-- [GeoPandas-Base](https://anaconda.org/conda-forge/geopandas-base/0.10.1/download/noarch/geopandas-base-0.10.1-pyha770c72_0.tar.bz2)
-- [Numpy](https://anaconda.org/anaconda/numpy/1.20.3/download/win-64/numpy-1.20.3-py39ha4e8547_0.tar.bz2)
-- [MatPlotLib](https://anaconda.org/anaconda/matplotlib/3.4.2/download/win-64/matplotlib-3.4.2-py39haa95532_0.tar.bz2)
+- [geo_env Conda Environment]() (to be added)
 - _The GISViewer will not work on an offline system so no need to install Java_
 
 _All further instructions assume the above have been moved to the offline system and will only apply to that system_
@@ -65,13 +62,16 @@ _All further instructions assume the above have been moved to the offline system
 3. Run `conda init`
 4. Close the Anaconda shell and open an PowerShell7
 5. The command line should have a `(base)` at the beginning such as `(base) PS C:\Users\`
-6. Run `conda create --name geo_env` and then `conda activate geo_env`
 
-## 9. Conda Packages
-1. Open a PowerShell7 and run `conda activate geo_env`
-2. Run `conda install <path to package>/geopandas-0.40-py37_1.tar.bz2`
-3. Run `conda install <path to package>/numpy-1.20.3-py39ha4e8547_0.tar.bz2`
-4. Run `conda install <path to pacakge>/matplotlib-3.4.2-py39haa95532_0.tar.bz2`
+## 9. Conda Environment and Packages
+1. Unpack geo_env.tar.gz using 7zip
+2. In the geo_env.tar directory unpack geo_env.tar using 7zip
+3. Open a PowerShell7 in the geo_env dir
+4. Run `.\Scripts\activate.bat`
+5. Run `.\Scripts\conda-unpack.exe`
+6. Close the terminal
+7. Move the geo_env directory to "<path to user directory>\anaconda3\envs" (ex: C:\Users\someUser\anaconda3\envs)
+8. Open a PowerShell7 and run `conda activate geo_env`. Verify that the beginning of the terminal line resembles `(geo_env) PS C:\Users\`
 
 ## 10. Setting Colors
 By default colors are turned off in PowerShell but can be turned on using a registry key
