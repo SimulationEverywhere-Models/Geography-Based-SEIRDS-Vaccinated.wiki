@@ -3,7 +3,6 @@ _The following requires a computer with an internet connection and a way to move
 ## 1. Get the Installers and Repository
 Download each of the following and move them to the offline computer (via USB, portable drive, LAN...)
 - [SEVIRDS Repository](https://github.com/SimulationEverywhere-Models/Geography-Based-SEIRDS-Vaccinated/archive/refs/heads/master.zip)
-- [Cadmium Repository](https://github.com/SimulationEverywhere/cadmium/archive/refs/heads/master.zip)
 - [PowerShell 7.1.4](https://github.com/PowerShell/PowerShell/releases/download/v7.1.4/PowerShell-7.1.4-win-x64.msi)
 - [CMake 3.21.3](https://github.com/Kitware/CMake/releases/download/v3.21.3/cmake-3.21.3-windows-x86_64.msi)
 - [GCC 8.1.0](https://sourceforge.net/projects/mingw-w64/files/Toolchains%20targetting%20Win64/Personal%20Builds/mingw-builds/8.1.0/threads-posix/seh/x86_64-8.1.0-release-posix-seh-rt_v6-rev0.7z)
@@ -13,12 +12,19 @@ Download each of the following and move them to the offline computer (via USB, p
 - [geo_env Conda Environment]() (to be added)
 - _The GISViewer will not work on an offline system so no need to install Java_
 
+### 1.5 Setting Up Cadmium
+Cadmium is dependent on a third-party JSON library and so the repo must first be cloned on the online machine then exported to the offline machine.
+1. On the online machine with [git](https://git-scm.com/downloads) installed
+2. In a command prompt type navigate to directory to clone the repo
+3. Run `git clone https://github.com/SimulationEverywhere/cadmium.git`
+4. Once the process completes .zip or .7z the whole directory
+
 _All further instructions assume the above have been moved to the offline system and will only apply to that system_
 ## 2. Installing SEVIRDS and Cadmium
-1. Extract both .zip files in some meaningful location
+1. Extract both compressed files in some meaningful location
 2. Verify that Cadmium is in the same location as SEVIRDS (but not in the SEVIRDS folder)
 
-## 3. Installing PowerShell
+## 3. Installing PowerShell7
 1. Run the installer and wait for it to complete
 2. Open it by typing 'PowerShell 7' in the Windows search
 3. Verify that pwsh --version shows the version is at least 7
