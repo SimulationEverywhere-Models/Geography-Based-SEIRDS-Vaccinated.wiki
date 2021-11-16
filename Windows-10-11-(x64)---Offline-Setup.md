@@ -9,7 +9,7 @@ Download each of the following and move them to the offline computer (via USB, p
 - [Boost 1.77.0](https://boostorg.jfrog.io/ui/native/main/release/1.77.0/source/) (Get the .zip)
 - [Python 3.9.7](https://www.python.org/ftp/python/3.9.7/python-3.9.7-amd64.exe)
 - [Anaconda 3](https://repo.anaconda.com/archive/Anaconda3-2021.05-Windows-x86_64.exe)
-- [geo_env Conda Environment]() (to be added)
+- [geo_env Conda Environment](https://www.sce.carleton.ca/faculty/wainer/DND/)
 - _The GISViewer will not work on an offline system so no need to install Java_
 
 ### 1.5 Setting Up Cadmium
